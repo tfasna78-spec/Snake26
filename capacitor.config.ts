@@ -2,7 +2,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 
 const config: CapacitorConfig = {
   appId: "com.snake26.game",
-  appName: "SNAKE 26",
+  appName: "SNAKMUH 26",
   webDir: "dist"
 };
 
