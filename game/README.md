@@ -1,4 +1,4 @@
-# SNAKMUH 26 — 3D Arena
+# The Snake of Warriors — 3D Arena
 
 A mobile-first Three.js snake arena with touch steering, boost, collectible energy orbs, AI rival snakes, score tracking, and a local best score.
 
