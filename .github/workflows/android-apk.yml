@@ -1,4 +1,4 @@
-name: The Snake of Warriors Android APK
+name: The Snake of Warriors Android build
 
 on:
   workflow_dispatch:
