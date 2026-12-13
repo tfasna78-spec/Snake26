@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: snake26-server
+    runtime: node
+    plan: free
+    buildCommand: unzip -o SNAKE26-Next-Test-Build.zip -d . && cd SNAKE26/server && npm install && npm run build
+    startCommand: cd SNAKE26/server && npm start
+    healthCheckPath: /
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
