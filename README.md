@@ -1,6 +1,6 @@
-# SNAKE 26
+# SNAKMUH 26
 
-SNAKE 26 is a mobile-first 3D snake arena game built with Three.js and Capacitor for Android.
+SNAKMUH 26 is a mobile-first 3D snake arena game built with Three.js and Capacitor for Android.
 
 ## Game features
 - 3D arena with a follow camera
@@ -19,4 +19,4 @@ The Android GitHub Actions workflow builds a debug APK for testing and an unsign
 The rivals are local AI opponents, not live human multiplayer. Scores are client-submitted and should be treated as casual leaderboard scores, not cheat-proof competition. The app must be tested on real Android devices and its privacy, child-safety, Data safety, and Play listing details reviewed by a parent/guardian before public release.
 
 ## Privacy
-[Read the SNAKE 26 privacy policy](https://raw.githubusercontent.com/tfasna78-spec/Snake26/main/game/privacy.html).
+[Read the SNAKMUH 26 privacy policy](https://raw.githubusercontent.com/tfasna78-spec/Snake26/main/game/privacy.html).
