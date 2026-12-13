@@ -1,4 +1,4 @@
-name: The Snake War of Electric Android build
+name: The Snake of Warriors Android build
 
 on:
   workflow_dispatch:
@@ -67,7 +67,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: THE SNAKE WAR OF ELECTRIC-26-Android-build
+          name: The-Snake-of-Warriors-Android-build
           path: |
             SNAKE26/android/app/build/outputs/apk/debug/app-debug.apk
             SNAKE26/android/app/build/outputs/bundle/release/app-release.aab
